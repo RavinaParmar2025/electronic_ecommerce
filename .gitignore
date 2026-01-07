@@ -1,0 +1,54 @@
+# ---------------------------
+# OS generated files
+# ---------------------------
+.DS_Store
+Thumbs.db
+
+# ---------------------------
+# IDE / Editor files
+# ---------------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ---------------------------
+# PHP dependency folders
+# ---------------------------
+vendor/
+
+# ---------------------------
+# Environment / config files
+# ---------------------------
+.env
+.env.local
+.env.*.local
+
+# Database config files (edit path if needed)
+config/db.php
+config/database.php
+
+# ---------------------------
+# Logs & cache
+# ---------------------------
+*.log
+logs/
+cache/
+tmp/
+
+# ---------------------------
+# Uploaded files (user uploads)
+# ---------------------------
+uploads/
+public/uploads/
+
+# ---------------------------
+# Database dump files
+# ---------------------------
+*.sql
+
+# ---------------------------
+# Backup files
+# ---------------------------
+*.bak
+*.backup
